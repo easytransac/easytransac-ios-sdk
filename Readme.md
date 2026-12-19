@@ -1,8 +1,11 @@
 > [!WARNING]
 > **This repository is deprecated and archived. It is no longer maintained.**
 >
-> The `easytransac://pay` integration is now documented directly in the Easytransac public documentation, with no separate SDK:
-> https://www.easytransac.com/en/documentation
+> Opening the Easytransac app from your own mobile app is now documented directly in the Easytransac public documentation, with no separate SDK:
+> - English: https://www.easytransac.com/en/documentation#tag/Mobile-integration
+> - Français : https://www.easytransac.com/fr/documentation#tag/Integration-mobile
+>
+> Already using `easytransac://pay`? See the migration guide: https://www.easytransac.com/en/documentation#tag/Mobile-integration/Migrating-from-version-1
 >
 > Existing integrations using the `easytransac://pay` URL scheme keep working. This repository is kept read-only for reference only.
 
@@ -36,7 +39,7 @@ easytransac://pay
 ## Documentation and parameters
 
 The parameters related to the SDK configuration are available in our public documentation:  
-https://www.easytransac.com/en/documentation#tag/Appendices/Android-iOS-SDK
+https://www.easytransac.com/en/documentation#tag/Mobile-integration
 
 ## General information
 
