@@ -1,3 +1,11 @@
+> [!WARNING]
+> **This repository is deprecated and archived. It is no longer maintained.**
+>
+> The `easytransac://pay` integration is now documented directly in the Easytransac public documentation, with no separate SDK:
+> https://www.easytransac.com/en/documentation
+>
+> Existing integrations using the `easytransac://pay` URL scheme keep working. This repository is kept read-only for reference only.
+
 # Easytransac iOS SDK
 
 ## Overview
